@@ -127,7 +127,7 @@ DECLARE_SOA_COLUMN(ZvtxFT0vPV, zVtxFT0vPV, int);
 DECLARE_SOA_COLUMN(VtxITSTPC, vtxITSTPC, int);
 // information about mask names -> Common/CCDB/RCTSelectionFlags.h
 DECLARE_SOA_BITMAP_COLUMN(Rct, rct, 32);             //! run condition table mask
-DECLARE_SOA_BITMAP_COLUMN(SelFlags, selFlags, 64); //! all selection flags
+DECLARE_SOA_BITMAP_COLUMN(SelFlags, selFlags, 64);   //! all selection flags
 
 DECLARE_SOA_DYNAMIC_COLUMN(IsNoCollRofStrict, isNoCollRofStrict,
                            [](uint64_t selFlags) -> bool { return TESTBIT(selFlags, o2::aod::evsel::kNoCollInRofStrict); });
